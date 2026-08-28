@@ -1,8 +1,8 @@
-BBR1 Android Mod Build History
+BBR2 buli histori
 
 Latest: v41
 
-v1 - Boss Replay
+v1 - Boss pley
 APK: versioned_builds\BBR1_v1_boss_replay_signed.apk
 
 v2 - Paid Cars
