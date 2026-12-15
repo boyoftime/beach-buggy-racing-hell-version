@@ -1,4 +1,4 @@
-# Beach Buggy Racing — Hell Version
+someles trick
 
 A modding project for **Beach Buggy Racing 1** (Android, `com.vectorunit.purple.googleplay`).
 It re-skins the game with a dark "hell / zombie / volcanic" theme and overhauls the
@@ -10,7 +10,7 @@ career AI into a brutal, fast, boss-grade challenge.
 
 ## ⬇️ Download
 
-**[Download the Hell Version (v46) APK »](https://github.com/boyoftime/beach-buggy-racing-hell-version/releases/download/v46/BBR1_v46_boss_elite_signed.apk)**
+**[Download the Hell Version (v46) APK »](https://github.com/boyoftime/beach-someless trick version/releases/download/v46/BBR1_v46_boss_elite_signed.apk)**
 — mod for Beach Buggy Racing **v2026.05.18** (Android). Currently a **beta** — still being made more amazing.
 
 ## 📸 Screenshots
